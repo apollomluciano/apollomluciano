@@ -1,9 +1,6 @@
 ![Apollo Habbo banner](apollo-habbo-banner.gif)
 # Apollo Luciano
 Performance Marketing Strategist — Meta & Google Ads | PPC | HighLevel Certified Admin | Turning ad spend into qualified leads & booked appointments
-## Now brewing
-![Apollo Habbo speech](apollo-habbo-speech.png)
-- [aml-framework](https://github.com/apollomluciano/aml-framework) — my performance marketing playbook, free. Grab it right below.
 ## Achievements
 - Performance Marketing Specialist — Estate Pools & Fort Fences, Oct 2026–present
 - Estate Pools Oct 2026 first month: A$3,038.52 ad spend, 24 enquiries, 3 jobs signed worth A$287,450, Meta A$72.18/enquiry
