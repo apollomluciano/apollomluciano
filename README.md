@@ -8,7 +8,12 @@ Performance Marketing Strategist — Meta & Google Ads | PPC | HighLevel Certifi
 - Fort Fences Google Ads: A$2,021.71 spend, 32 enquiries since 10 Aug 2026, 5 quotes worth A$87k in the 6–18 Nov week
 - 6+ years in paid media
 - 59 certifications (HighLevel Certified Admin Nov 2026, Google Ads Search Professional Sep 2026, Google Ads Video Oct 2026, Google Analytics 2026)
+
+## Certifications
+![Certifications](apollo-certifications-banner.png)
+**59 certifications** — [View all certifications](CERTIFICATIONS.md) · also on [LinkedIn](https://www.linkedin.com/in/apollomluciano/details/certifications/)
+
 ## Find me
 - LinkedIn: https://www.linkedin.com/in/apollomluciano/
-- Instagram: https://www.instagram.com/apollomluciano
+- Instagram: https://www.instagram.com/apollomluciano/
 - Facebook: https://www.facebook.com/apollomluciano
