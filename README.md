@@ -3,6 +3,16 @@
 
 Turning ad spend into qualified leads and booked appointments.
 
+## Now working on
+
+![Apollo cartoon avatar](apollo-cartoon.png)
+
+| | | |
+|---|---|---|
+| ep | Estate Pools — Meta & Google Ads | live |
+| ff | Fort Fences — Google Ads | live |
+| next | a new client, probably | brewing |
+
 ## Achievements
 
 - **Performance Marketing Specialist — Estate Pools & Fort Fences** (Oct 2026–present)
