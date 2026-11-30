@@ -12,6 +12,7 @@ Performance Marketing Strategist — Meta & Google Ads | PPC | HighLevel Certifi
 ## Certifications
 ![Certifications](apollo-certifications-banner.png)
 **59 certifications** — [View all certifications](CERTIFICATIONS.md) · also on [LinkedIn](https://www.linkedin.com/in/apollomluciano/details/certifications/)
+![Google badges](apollo-google-badges.png)
 
 ## Find me
 - LinkedIn: https://www.linkedin.com/in/apollomluciano/
