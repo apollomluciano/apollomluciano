@@ -7,6 +7,7 @@
 > Note: some Google / HubSpot certifications from 2025 have expired on LinkedIn (shown as Expired below). The current ones are marked ✅ Current.
 
 ## 🔵 Google — 11 badges
+![Google badges](apollo-google-badges.png)
 
 | Certification | Issued | Status |
 |---|---|---|
